@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "7892b1054d21b062c9a516ad6b624030b8dc704ede29e86ab560b3c4fcae234b",
-  "syncedAt": "2026-11-13T08:08:41.495675+00:00",
+  "contentVersion": "5b26ebaf62cae3f953c53dc4c4b1e2a4d56b25f1314c03a1b85facf727bb1e63",
+  "syncedAt": "2026-12-09T12:38:59.064740+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -2920,7 +2920,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3849,7 +3849,7 @@
           "text": "Explicit human visual approval and gameplay integration remain separate."
         }
       ],
-      "status": "Review",
+      "status": "Backlog",
       "priority": null,
       "area": "Art production",
       "maturity": null,
