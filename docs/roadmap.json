@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "5b26ebaf62cae3f953c53dc4c4b1e2a4d56b25f1314c03a1b85facf727bb1e63",
-  "syncedAt": "2026-12-09T12:38:59.064740+00:00",
+  "contentVersion": "436805666e06edda309ed5981125f0d73a7601561f273bf275093e2553c97164",
+  "syncedAt": "2026-12-10T03:37:22.599601+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -1546,8 +1546,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Combat",
+      "priority": null,
+      "area": "Gameplay",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/36",
@@ -2920,7 +2920,7 @@
         }
       ],
       "status": "Done",
-      "priority": null,
+      "priority": "Now",
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3348,7 +3348,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3849,7 +3849,7 @@
           "text": "Explicit human visual approval and gameplay integration remain separate."
         }
       ],
-      "status": "Backlog",
+      "status": "Review",
       "priority": null,
       "area": "Art production",
       "maturity": null,
