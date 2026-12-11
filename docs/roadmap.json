@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "074de02986aab3eebd81b1ea60069b0053c39cdf47c09d3dfb793e4647b22e23",
-  "syncedAt": "2026-12-10T18:53:27.599682+00:00",
+  "contentVersion": "c9be253110ab0cbce33d18466c6d1398286102138e71411627a439405e0a3e78",
+  "syncedAt": "2026-12-11T09:29:41.731094+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -51,8 +51,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Combat",
+      "priority": null,
+      "area": "Acceptance",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/1",
@@ -97,8 +97,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Next",
-      "area": "Gameplay",
+      "priority": null,
+      "area": "Acceptance",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/2",
@@ -197,8 +197,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Next",
-      "area": "Gameplay",
+      "priority": null,
+      "area": "Acceptance",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/4",
@@ -295,8 +295,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "NPC production",
+      "priority": null,
+      "area": "Art production",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/6",
@@ -953,8 +953,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Release review",
+      "priority": null,
+      "area": "Production tooling",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/24",
@@ -1036,8 +1036,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Art",
+      "priority": null,
+      "area": "Production tooling",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/25",
@@ -1087,7 +1087,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Production tooling",
       "maturity": null,
       "note": "",
@@ -1127,7 +1127,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Next",
+      "priority": null,
       "area": "Production tooling",
       "maturity": null,
       "note": "",
@@ -1392,8 +1392,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Combat",
+      "priority": null,
+      "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/33",
@@ -1546,8 +1546,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Combat",
+      "priority": null,
+      "area": "Gameplay",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/36",
@@ -1596,7 +1596,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -1642,7 +1642,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -1680,7 +1680,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -1718,7 +1718,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -1832,7 +1832,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -1966,7 +1966,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -2105,7 +2105,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -2691,8 +2691,8 @@
         }
       ],
       "status": "Backlog",
-      "priority": "Next",
-      "area": "Combat",
+      "priority": null,
+      "area": "Gameplay",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/67",
@@ -2873,7 +2873,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3010,8 +3010,8 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
-      "area": "Art",
+      "priority": null,
+      "area": "Art production",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/75",
@@ -3057,7 +3057,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3104,7 +3104,7 @@
         }
       ],
       "status": "Backlog",
-      "priority": "Later",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3252,8 +3252,8 @@
         }
       ],
       "status": "Backlog",
-      "priority": "Later",
-      "area": "Art",
+      "priority": null,
+      "area": "Art production",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/87",
@@ -3348,7 +3348,7 @@
         }
       ],
       "status": "Done",
-      "priority": "Now",
+      "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
@@ -3456,8 +3456,8 @@
         }
       ],
       "status": "Backlog",
-      "priority": "Later",
-      "area": "Art",
+      "priority": null,
+      "area": "Production tooling",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/91",
