@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "6ffe1db359e01ab7c2841b998f97bf335730457ea62e62c527c75162c6166597",
-  "syncedAt": "2026-12-22T06:56:38.114498+00:00",
+  "contentVersion": "25e45a15b14c1c81c32e2951fa11ef141f4aa28f5df689f06f31ae8825322343",
+  "syncedAt": "2026-12-22T07:07:59.327998+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -4101,26 +4101,64 @@
           "text": "Verify headless smoke, reset, joint stability and 60 low-force directional comparison trials."
         },
         {
-          "done": false,
-          "text": "Review remaining ankle and floor-contact cases at 1080p."
+          "done": true,
+          "text": "Rendered 1080p passive review completed."
         },
         {
-          "done": false,
-          "text": "Evaluate pinned MIT-compatible Active Ragdoll and Kickback separately on shared rig; record license, integration, recovery and performance evidence before choosing one."
+          "done": true,
+          "text": "Active-ragdoll evaluation transferred to GAME-39 (#121) at Jason's direction."
         },
         {
-          "done": false,
-          "text": "Preserve combat authority and existing art approvals; no production promotion without acceptance."
+          "done": true,
+          "text": "Packaged gore and adapter checks passed; prior scoped human approval retained."
         }
       ],
-      "status": "Review",
+      "status": "Done",
       "priority": "Now",
       "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/117",
-      "updatedAt": "2026-12-22T06:32:20Z",
+      "updatedAt": "2026-12-22T07:07:43Z",
       "order": 91,
+      "statusSource": "issue"
+    },
+    {
+      "key": "GAME-39",
+      "number": 121,
+      "title": "Evaluate active-ragdoll candidates on Hero",
+      "category": "game",
+      "summary": "Evaluate two active-ragdoll candidates on Hero in isolated trials, including recovery, stability and performance.",
+      "scope": [
+        "Evaluate two active-ragdoll candidates on Hero in isolated trials, including recovery, stability and performance."
+      ],
+      "evidence": [],
+      "acceptance": [
+        {
+          "done": false,
+          "text": "Retain pinned source and license audits."
+        },
+        {
+          "done": false,
+          "text": "Build separate Hero adapters and verify bone axes, mass, collisions and reset."
+        },
+        {
+          "done": false,
+          "text": "Compare balance, recovery, impact stability and 1/4/8 actor performance."
+        },
+        {
+          "done": false,
+          "text": "Obtain human visual acceptance before selecting or promoting a candidate."
+        }
+      ],
+      "status": "Backlog",
+      "priority": null,
+      "area": "Gameplay",
+      "maturity": null,
+      "note": "",
+      "url": "https://github.com/LivezWithParentz/godot-game-main/issues/121",
+      "updatedAt": "2026-12-22T07:06:23Z",
+      "order": 92,
       "statusSource": "issue"
     }
   ]
