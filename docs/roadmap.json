@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "8a0a5b8c5a7d3dc5573de7f98e9d04defabf440a241f565aa2e0d3d11ad4731e",
-  "syncedAt": "2026-12-22T06:07:09.680866+00:00",
+  "contentVersion": "eb72f033cd2854e9ee7b4e98589b5546ec7b11c32f13b996d062d903019ef56a",
+  "syncedAt": "2026-12-22T06:09:48.500852+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -58,7 +58,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/1",
       "updatedAt": "2026-10-29T05:00:20Z",
       "order": 1,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-02",
@@ -104,7 +104,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/2",
       "updatedAt": "2026-10-28T04:35:45Z",
       "order": 2,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-03",
@@ -154,7 +154,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/3",
       "updatedAt": "2026-10-28T04:52:00Z",
       "order": 3,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-04",
@@ -204,7 +204,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/4",
       "updatedAt": "2026-11-08T18:54:59Z",
       "order": 4,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-05",
@@ -256,7 +256,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/5",
       "updatedAt": "2026-10-21T04:13:25Z",
       "order": 5,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-01",
@@ -302,7 +302,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/6",
       "updatedAt": "2026-11-01T05:20:31Z",
       "order": 6,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-02",
@@ -348,7 +348,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/7",
       "updatedAt": "2026-10-17T19:35:18Z",
       "order": 7,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M0",
@@ -388,7 +388,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/8",
       "updatedAt": "2026-10-17T19:54:33Z",
       "order": 0,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-01",
@@ -414,7 +414,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/9",
       "updatedAt": "2026-10-17T19:35:30Z",
       "order": 9,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M1",
@@ -450,7 +450,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/10",
       "updatedAt": "2026-10-17T19:54:34Z",
       "order": 10,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M2",
@@ -486,7 +486,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/11",
       "updatedAt": "2026-10-17T19:54:34Z",
       "order": 20,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M3",
@@ -522,7 +522,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/12",
       "updatedAt": "2026-10-17T19:54:36Z",
       "order": 30,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M4",
@@ -558,7 +558,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/13",
       "updatedAt": "2026-10-17T19:54:37Z",
       "order": 40,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M5",
@@ -594,7 +594,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/14",
       "updatedAt": "2026-10-17T19:54:38Z",
       "order": 50,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M6",
@@ -630,7 +630,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/15",
       "updatedAt": "2026-10-17T19:54:39Z",
       "order": 60,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M7",
@@ -666,7 +666,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/16",
       "updatedAt": "2026-10-17T19:54:40Z",
       "order": 70,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M8",
@@ -702,7 +702,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/17",
       "updatedAt": "2026-10-18T23:04:57Z",
       "order": 80,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M9",
@@ -738,7 +738,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/18",
       "updatedAt": "2026-10-17T19:54:42Z",
       "order": 90,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M10",
@@ -774,7 +774,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/19",
       "updatedAt": "2026-10-17T19:54:43Z",
       "order": 100,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M11",
@@ -810,7 +810,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/20",
       "updatedAt": "2026-10-17T19:54:44Z",
       "order": 110,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M12a",
@@ -846,7 +846,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/21",
       "updatedAt": "2026-10-17T19:54:45Z",
       "order": 121,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M12b",
@@ -882,7 +882,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/22",
       "updatedAt": "2026-10-17T19:54:45Z",
       "order": 122,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-M12c",
@@ -918,7 +918,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/23",
       "updatedAt": "2026-10-17T19:54:46Z",
       "order": 123,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-02",
@@ -960,7 +960,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/24",
       "updatedAt": "2026-11-01T05:34:43Z",
       "order": 24,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-03",
@@ -1043,7 +1043,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/25",
       "updatedAt": "2026-10-30T05:49:37Z",
       "order": 25,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-04",
@@ -1094,7 +1094,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/26",
       "updatedAt": "2026-10-17T22:56:07Z",
       "order": 26,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-05",
@@ -1134,7 +1134,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/27",
       "updatedAt": "2026-10-17T22:54:14Z",
       "order": 27,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-03",
@@ -1155,7 +1155,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/28",
       "updatedAt": "2026-11-01T04:24:22Z",
       "order": 28,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-01",
@@ -1202,14 +1202,14 @@
         }
       ],
       "status": "Done",
-      "priority": null,
+      "priority": "Now",
       "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/29",
-      "updatedAt": "2026-12-22T06:06:38Z",
+      "updatedAt": "2026-12-22T06:08:40Z",
       "order": 29,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-02",
@@ -1251,7 +1251,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/30",
       "updatedAt": "2026-10-30T04:19:33Z",
       "order": 30,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-03",
@@ -1293,7 +1293,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/31",
       "updatedAt": "2026-10-30T05:06:46Z",
       "order": 31,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-04",
@@ -1347,7 +1347,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/32",
       "updatedAt": "2026-10-25T18:47:54Z",
       "order": 32,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-05",
@@ -1401,7 +1401,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/33",
       "updatedAt": "2026-11-07T05:26:39Z",
       "order": 33,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-06",
@@ -1471,7 +1471,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/34",
       "updatedAt": "2026-11-07T06:05:47Z",
       "order": 34,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-07",
@@ -1513,7 +1513,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/35",
       "updatedAt": "2026-11-08T23:26:00Z",
       "order": 35,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-08",
@@ -1555,7 +1555,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/36",
       "updatedAt": "2026-11-10T23:58:02Z",
       "order": 36,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-09",
@@ -1605,7 +1605,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/37",
       "updatedAt": "2026-10-30T06:17:50Z",
       "order": 37,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-10",
@@ -1651,7 +1651,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/38",
       "updatedAt": "2026-11-12T07:42:32Z",
       "order": 38,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-11",
@@ -1689,7 +1689,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/39",
       "updatedAt": "2026-11-12T07:41:52Z",
       "order": 39,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-12",
@@ -1727,7 +1727,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/40",
       "updatedAt": "2026-11-12T07:41:55Z",
       "order": 40,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-13",
@@ -1765,7 +1765,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/41",
       "updatedAt": "2026-11-12T07:41:57Z",
       "order": 41,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-14",
@@ -1803,7 +1803,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/42",
       "updatedAt": "2026-11-12T07:42:00Z",
       "order": 42,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-15",
@@ -1841,7 +1841,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/43",
       "updatedAt": "2026-11-12T07:42:03Z",
       "order": 43,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-16",
@@ -1879,7 +1879,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/44",
       "updatedAt": "2026-11-12T07:42:06Z",
       "order": 44,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-17",
@@ -1929,7 +1929,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/45",
       "updatedAt": "2026-10-20T22:15:06Z",
       "order": 45,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-18",
@@ -1975,7 +1975,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/46",
       "updatedAt": "2026-10-21T00:58:37Z",
       "order": 46,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-06",
@@ -2017,7 +2017,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/47",
       "updatedAt": "2026-10-21T04:09:44Z",
       "order": 47,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-04",
@@ -2060,7 +2060,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/50",
       "updatedAt": "2026-10-22T05:34:47Z",
       "order": 48,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-19",
@@ -2114,7 +2114,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/52",
       "updatedAt": "2026-10-25T19:17:15Z",
       "order": 49,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-05",
@@ -2156,7 +2156,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/53",
       "updatedAt": "2026-10-22T04:55:36Z",
       "order": 50,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-06",
@@ -2196,7 +2196,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/54",
       "updatedAt": "2026-10-25T20:07:20Z",
       "order": 51,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-20",
@@ -2234,7 +2234,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/55",
       "updatedAt": "2026-10-23T16:14:14Z",
       "order": 52,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-00",
@@ -2286,7 +2286,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/56",
       "updatedAt": "2026-10-28T03:20:09Z",
       "order": 53,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-01",
@@ -2332,7 +2332,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/57",
       "updatedAt": "2026-10-25T19:36:24Z",
       "order": 54,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-02",
@@ -2370,7 +2370,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/58",
       "updatedAt": "2026-10-25T23:33:49Z",
       "order": 55,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-03",
@@ -2416,7 +2416,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/59",
       "updatedAt": "2026-10-26T03:48:44Z",
       "order": 56,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-04",
@@ -2462,7 +2462,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/60",
       "updatedAt": "2026-10-26T05:55:28Z",
       "order": 57,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-05",
@@ -2508,7 +2508,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/61",
       "updatedAt": "2026-10-26T17:10:27Z",
       "order": 58,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GFX-06",
@@ -2554,7 +2554,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/62",
       "updatedAt": "2026-10-28T03:20:07Z",
       "order": 59,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-21",
@@ -2604,7 +2604,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/63",
       "updatedAt": "2026-10-25T19:16:39Z",
       "order": 60,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-07",
@@ -2646,7 +2646,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/64",
       "updatedAt": "2026-11-12T00:34:53Z",
       "order": 61,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-22",
@@ -2693,14 +2693,14 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Next",
       "area": "Gameplay",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/67",
-      "updatedAt": "2026-12-22T06:06:15Z",
+      "updatedAt": "2026-12-22T06:08:42Z",
       "order": 62,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-07",
@@ -2754,7 +2754,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/68",
       "updatedAt": "2026-10-28T05:43:15Z",
       "order": 63,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-23",
@@ -2797,7 +2797,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/69",
       "updatedAt": "2026-10-30T04:12:01Z",
       "order": 64,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-24",
@@ -2840,7 +2840,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/71",
       "updatedAt": "2026-10-31T03:28:45Z",
       "order": 65,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-25",
@@ -2882,7 +2882,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/72",
       "updatedAt": "2026-10-31T03:28:50Z",
       "order": 66,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-26",
@@ -2929,7 +2929,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/73",
       "updatedAt": "2026-10-31T17:34:45Z",
       "order": 67,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-08",
@@ -2979,7 +2979,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/74",
       "updatedAt": "2026-11-01T05:17:03Z",
       "order": 68,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-08",
@@ -3019,7 +3019,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/75",
       "updatedAt": "2026-10-31T04:44:10Z",
       "order": 69,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-27",
@@ -3066,7 +3066,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/76",
       "updatedAt": "2026-10-31T05:58:26Z",
       "order": 70,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-28",
@@ -3113,7 +3113,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/77",
       "updatedAt": "2026-10-31T05:57:41Z",
       "order": 71,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-06",
@@ -3169,7 +3169,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/80",
       "updatedAt": "2026-11-08T23:17:21Z",
       "order": 72,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-29",
@@ -3211,7 +3211,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/86",
       "updatedAt": "2026-11-09T05:37:19Z",
       "order": 73,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-09",
@@ -3261,7 +3261,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/87",
       "updatedAt": "2026-11-07T07:08:37Z",
       "order": 74,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-30",
@@ -3311,7 +3311,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/88",
       "updatedAt": "2026-11-09T05:37:21Z",
       "order": 75,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-31",
@@ -3357,7 +3357,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/89",
       "updatedAt": "2026-11-08T05:17:44Z",
       "order": 76,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-07",
@@ -3401,7 +3401,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/90",
       "updatedAt": "2026-11-08T09:34:33Z",
       "order": 77,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-08",
@@ -3465,7 +3465,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/91",
       "updatedAt": "2026-11-12T00:34:57Z",
       "order": 78,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-32",
@@ -3529,7 +3529,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/94",
       "updatedAt": "2026-11-10T06:05:51Z",
       "order": 79,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "QA-09",
@@ -3573,7 +3573,47 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/95",
       "updatedAt": "2026-11-10T23:18:59Z",
       "order": 80,
-      "statusSource": "project"
+      "statusSource": "issue"
+    },
+    {
+      "key": "ART-10",
+      "number": 96,
+      "title": "Build and review Tomas's tannery workshop",
+      "category": "art",
+      "summary": "Build and review Tomas's tannery workshop.",
+      "scope": [],
+      "evidence": [],
+      "acceptance": [
+        {
+          "done": true,
+          "text": "Project import, editor validation and headless launch completed without parser/scene-loading failures."
+        },
+        {
+          "done": true,
+          "text": "Focused testtannery and testtown pass."
+        },
+        {
+          "done": true,
+          "text": "Automated workshop approach, town navigation, major vat collision and region reconstruction checks pass."
+        },
+        {
+          "done": true,
+          "text": "Jason explicitly accepts the reviewed appearance and requests completion."
+        },
+        {
+          "done": true,
+          "text": "Acceptance, technical evidence and limits recorded in PLAN.md and implementation notes."
+        }
+      ],
+      "status": "Done",
+      "priority": "Later",
+      "area": "Art production",
+      "maturity": null,
+      "note": "",
+      "url": "https://github.com/LivezWithParentz/godot-game-main/issues/96",
+      "updatedAt": "2026-12-22T06:08:44Z",
+      "order": 86,
+      "statusSource": "issue"
     },
     {
       "key": "GAME-33",
@@ -3615,7 +3655,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/98",
       "updatedAt": "2026-11-10T22:19:29Z",
       "order": 81,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-34",
@@ -3665,7 +3705,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/99",
       "updatedAt": "2026-11-10T22:19:31Z",
       "order": 82,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-35",
@@ -3711,7 +3751,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/100",
       "updatedAt": "2026-11-10T22:19:32Z",
       "order": 83,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-36",
@@ -3757,7 +3797,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/101",
       "updatedAt": "2026-11-10T22:19:33Z",
       "order": 84,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-37",
@@ -3809,7 +3849,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/102",
       "updatedAt": "2026-11-10T22:41:53Z",
       "order": 85,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-11",
@@ -3851,15 +3891,15 @@
           "text": "Follow-up rollout prioritization and validation evidence recorded in PLAN.md, without retroactive claims that previously accepted gameplay is broken."
         }
       ],
-      "status": "Backlog",
-      "priority": null,
+      "status": "Review",
+      "priority": "Next",
       "area": "Art production",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/103",
-      "updatedAt": "2026-12-22T06:06:18Z",
+      "updatedAt": "2026-12-22T06:08:46Z",
       "order": 90,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-12",
@@ -3901,15 +3941,15 @@
           "text": "Explicit human visual approval and gameplay integration remain separate."
         }
       ],
-      "status": "Backlog",
-      "priority": null,
+      "status": "Review",
+      "priority": "Later",
       "area": "Art production",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/105",
-      "updatedAt": "2026-12-22T06:06:25Z",
+      "updatedAt": "2026-12-22T06:08:48Z",
       "order": 87,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "OPS-09",
@@ -3979,7 +4019,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/107",
       "updatedAt": "2026-11-13T06:27:24Z",
       "order": 88,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "ART-12",
@@ -4033,7 +4073,7 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/108",
       "updatedAt": "2026-11-13T06:27:27Z",
       "order": 89,
-      "statusSource": "project"
+      "statusSource": "issue"
     },
     {
       "key": "GAME-38",
@@ -4067,15 +4107,15 @@
           "text": "Preserve combat authority and existing art approvals; no production promotion without acceptance."
         }
       ],
-      "status": "Backlog",
-      "priority": null,
+      "status": "Review",
+      "priority": "Now",
       "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/117",
-      "updatedAt": "2026-12-22T06:06:22Z",
+      "updatedAt": "2026-12-22T06:08:51Z",
       "order": 91,
-      "statusSource": "project"
+      "statusSource": "issue"
     }
   ]
 }
