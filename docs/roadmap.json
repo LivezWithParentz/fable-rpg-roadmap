@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "f2659fd3fbbe4881dd5fc1090d1cbeba1f3131e6d90dd336c5e8c2c81bdef35c",
-  "syncedAt": "2026-12-22T06:32:37.814826+00:00",
+  "contentVersion": "4bd36a7407524a4717ffde767ae34e0c98f9fef3638a695b13c912b8a1c19364",
+  "syncedAt": "2026-12-22T06:42:17.158185+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -1982,9 +1982,9 @@
       "number": 47,
       "title": "Polish corpse falls and verify campaign gore performance",
       "category": "qa",
-      "summary": "Post-M12 polish. Owner: @LivezWithParentz. Area: Combat. Category: QA. Execution: Backlog.",
+      "summary": "Prototype in Review. The Raider combat review compares the existing intact ragdoll fall with an authored fall that lowers the pelvis to a held end pose. Godot regression checks passed. Hands-on floor-contact and campaign package review remain open.",
       "scope": [
-        "Post-M12 polish. Owner: @LivezWithParentz. Area: Combat. Category: QA. Execution: Backlog."
+        "Prototype in Review. The Raider combat review compares the existing intact ragdoll fall with an authored fall that lowers the pelvis to a held end pose. Godot regression checks passed. Hands-on floor-contact and campaign package review remain open."
       ],
       "evidence": [],
       "acceptance": [
@@ -2009,13 +2009,13 @@
           "text": "Pass relevant focused/rendered/packaged checks and obtain hands-on acceptance of corpse falls."
         }
       ],
-      "status": "Backlog",
-      "priority": "Later",
+      "status": "Review",
+      "priority": "Now",
       "area": "Acceptance",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/47",
-      "updatedAt": "2026-12-22T06:11:32Z",
+      "updatedAt": "2026-12-22T06:41:59Z",
       "order": 47,
       "statusSource": "issue"
     },
