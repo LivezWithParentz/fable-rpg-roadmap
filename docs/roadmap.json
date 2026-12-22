@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "c9be253110ab0cbce33d18466c6d1398286102138e71411627a439405e0a3e78",
-  "syncedAt": "2026-12-11T09:29:41.731094+00:00",
+  "contentVersion": "8a0a5b8c5a7d3dc5573de7f98e9d04defabf440a241f565aa2e0d3d11ad4731e",
+  "syncedAt": "2026-12-22T06:07:09.680866+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -1162,12 +1162,14 @@
       "number": 29,
       "title": "Combat and movement workstream - start here",
       "category": "game",
-      "summary": "Combat and movement workstream - start here.",
-      "scope": [],
+      "summary": "The bounded combat and movement workstream is complete. Stages 0 through 6 and the QA-01 campaign review have documented dispositions in PLAN.md and their closed issues. GAME-08 retains the measured contact limitation on the 20-degree calibration ramp. GAME-22 remains open as an optional choreography follow-up.",
+      "scope": [
+        "The bounded combat and movement workstream is complete. Stages 0 through 6 and the QA-01 campaign review have documented dispositions in PLAN.md and their closed issues. GAME-08 retains the measured contact limitation on the 20-degree calibration ramp. GAME-22 remains open as an optional choreography follow-up."
+      ],
       "evidence": [],
       "acceptance": [
         {
-          "done": false,
+          "done": true,
           "text": "Record source-backed baseline and bounded implementation scope for each active stage."
         },
         {
@@ -1195,17 +1197,17 @@
           "text": "QA-01 campaign review completed at Jason's direction (2026-10-28); see PLAN.md and issue #1 for exact scope and remaining independent follow-ups."
         },
         {
-          "done": false,
+          "done": true,
           "text": "PLAN.md records actual validation and human decisions; import, delivery or merge alone does not establish acceptance."
         }
       ],
-      "status": "Backlog",
+      "status": "Done",
       "priority": null,
       "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/29",
-      "updatedAt": "2026-11-10T23:58:17Z",
+      "updatedAt": "2026-12-22T06:06:38Z",
       "order": 29,
       "statusSource": "project"
     },
@@ -2696,7 +2698,7 @@
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/67",
-      "updatedAt": "2026-11-07T06:05:51Z",
+      "updatedAt": "2026-12-22T06:06:15Z",
       "order": 62,
       "statusSource": "project"
     },
@@ -3810,13 +3812,63 @@
       "statusSource": "project"
     },
     {
+      "key": "ART-11",
+      "number": 103,
+      "title": "Replace low-fidelity village buildings with approved Blender-authored architecture",
+      "category": "art",
+      "summary": "Prototype in Review. The previous cottage was rejected for roof proportions, porch overlap and doorway clearance. The latest source-vertex test also rejected one roof/gable pairing. Draft PR #104 was superseded by the original-kit workflow. Next, verify an exact kit pairing and measure roof coverage, ridge alignment and a…",
+      "scope": [
+        "Prototype in Review. The previous cottage was rejected for roof proportions, porch overlap and doorway clearance. The latest source-vertex test also rejected one roof/gable pairing. Draft PR #104 was superseded by the original-kit workflow. Next, verify an exact kit pairing and measure roof coverage, ridge alignment and a Hero-passable entrance. In-engine visual approval is still required before village rollout."
+      ],
+      "evidence": [],
+      "acceptance": [
+        {
+          "done": false,
+          "text": "Evidence-backed critique of representative existing structures with same-angle captures."
+        },
+        {
+          "done": false,
+          "text": "Original editable Blender source, imported Godot scene and material maps provided for a single quality exemplar."
+        },
+        {
+          "done": false,
+          "text": "Close-up and third-person in-engine images demonstrate a meaningful step up from the procedural first pass, without simply adding more box primitives."
+        },
+        {
+          "done": false,
+          "text": "Realistic scale, material continuity, door/window openings and roof joinery independently reviewed."
+        },
+        {
+          "done": false,
+          "text": "Physics/camera/nav, NPCs, scenes, quests, saves and travel regressions pass."
+        },
+        {
+          "done": false,
+          "text": "Jason explicitly approves the exemplar aesthetics before wider rollout."
+        },
+        {
+          "done": false,
+          "text": "Follow-up rollout prioritization and validation evidence recorded in PLAN.md, without retroactive claims that previously accepted gameplay is broken."
+        }
+      ],
+      "status": "Backlog",
+      "priority": null,
+      "area": "Art production",
+      "maturity": null,
+      "note": "",
+      "url": "https://github.com/LivezWithParentz/godot-game-main/issues/103",
+      "updatedAt": "2026-12-22T06:06:18Z",
+      "order": 90,
+      "statusSource": "project"
+    },
+    {
       "key": "ART-12",
       "number": 105,
       "title": "Pilot Sand3D procedural asset authoring for reproducible props and modular details",
       "category": "art",
-      "summary": "Category: Art. Area: Procedural Asset Authoring / Graphics Overhaul. Execution: Review once PR exists. Maturity: Prototype after code lands, not Validated. Do not bypass the gating prerequisite list of OPS-08 (#91) or automatically reopen that overhaul.",
+      "summary": "Prototype in Review. The ironbound chest passed local generation, Godot import and collision checks. The next decision is whether Sand3D improves iteration across two representative assets. Human art approval and gameplay integration remain pending.",
       "scope": [
-        "Category: Art. Area: Procedural Asset Authoring / Graphics Overhaul. Execution: Review once PR exists. Maturity: Prototype after code lands, not Validated. Do not bypass the gating prerequisite list of OPS-08 (#91) or automatically reopen that overhaul."
+        "Prototype in Review. The ironbound chest passed local generation, Godot import and collision checks. The next decision is whether Sand3D improves iteration across two representative assets. Human art approval and gameplay integration remain pending."
       ],
       "evidence": [],
       "acceptance": [
@@ -3855,7 +3907,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/105",
-      "updatedAt": "2026-11-12T06:06:46Z",
+      "updatedAt": "2026-12-22T06:06:25Z",
       "order": 87,
       "statusSource": "project"
     },
@@ -3981,6 +4033,48 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/108",
       "updatedAt": "2026-11-13T06:27:27Z",
       "order": 89,
+      "statusSource": "project"
+    },
+    {
+      "key": "GAME-38",
+      "number": 117,
+      "title": "Physics & Animation Lab — isolated Jolt baseline and active-ragdoll evaluation",
+      "category": "game",
+      "summary": "Implemented passive lab baseline in Review. Jason approved the 18-bone skinned rig in the Compare skinned sword trial. Next, repeat the remaining low-force impacts and evaluate the active-ragdoll candidates separately. The current draft carries unrelated art and tooling changes that need separate review before merge.",
+      "scope": [
+        "Implemented passive lab baseline in Review. Jason approved the 18-bone skinned rig in the Compare skinned sword trial. Next, repeat the remaining low-force impacts and evaluate the active-ragdoll candidates separately. The current draft carries unrelated art and tooling changes that need separate review before merge."
+      ],
+      "evidence": [],
+      "acceptance": [
+        {
+          "done": true,
+          "text": "Launch isolated lab on pinned Godot; no campaign save writes or production scene changes."
+        },
+        {
+          "done": true,
+          "text": "Existing humanoid idle/hit/death preview and resettable articulated proxy; directional impulses, adjustable mass/force, slow motion, props and frame timing."
+        },
+        {
+          "done": false,
+          "text": "Verify headless smoke, reset, joint stability and manual rendered behavior at 1080p."
+        },
+        {
+          "done": false,
+          "text": "Evaluate pinned MIT-compatible Active Ragdoll and Kickback separately on shared rig; record license, integration, recovery and performance evidence before choosing one."
+        },
+        {
+          "done": false,
+          "text": "Preserve combat authority and existing art approvals; no production promotion without acceptance."
+        }
+      ],
+      "status": "Backlog",
+      "priority": null,
+      "area": "Gameplay",
+      "maturity": null,
+      "note": "",
+      "url": "https://github.com/LivezWithParentz/godot-game-main/issues/117",
+      "updatedAt": "2026-12-22T06:06:22Z",
+      "order": 91,
       "statusSource": "project"
     }
   ]
