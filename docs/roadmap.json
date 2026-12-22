@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "eb72f033cd2854e9ee7b4e98589b5546ec7b11c32f13b996d062d903019ef56a",
-  "syncedAt": "2026-12-22T06:09:48.500852+00:00",
+  "contentVersion": "415d38df1917aab53d7eeff91b2e55b79614ac0418f5650e7d54957f9cf93e9a",
+  "syncedAt": "2026-12-22T06:11:57.070184+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -341,12 +341,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Art production",
       "maturity": null,
       "note": "Character art remains on hold pending Alex’s models and the relevant review. Delivery and technical checks do not imply visual approval.",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/7",
-      "updatedAt": "2026-10-17T19:35:18Z",
+      "updatedAt": "2026-12-22T06:11:30Z",
       "order": 7,
       "statusSource": "issue"
     },
@@ -2010,12 +2010,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Acceptance",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/47",
-      "updatedAt": "2026-10-21T04:09:44Z",
+      "updatedAt": "2026-12-22T06:11:32Z",
       "order": 47,
       "statusSource": "issue"
     },
@@ -2189,12 +2189,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Art production",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/54",
-      "updatedAt": "2026-10-25T20:07:20Z",
+      "updatedAt": "2026-12-22T06:11:33Z",
       "order": 51,
       "statusSource": "issue"
     },
@@ -2597,12 +2597,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/63",
-      "updatedAt": "2026-10-25T19:16:39Z",
+      "updatedAt": "2026-12-22T06:11:35Z",
       "order": 60,
       "statusSource": "issue"
     },
@@ -2639,12 +2639,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Acceptance",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/64",
-      "updatedAt": "2026-11-12T00:34:53Z",
+      "updatedAt": "2026-12-22T06:11:36Z",
       "order": 61,
       "statusSource": "issue"
     },
@@ -2747,12 +2747,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Art production",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/68",
-      "updatedAt": "2026-10-28T05:43:15Z",
+      "updatedAt": "2026-12-22T06:11:37Z",
       "order": 63,
       "statusSource": "issue"
     },
@@ -3106,12 +3106,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Gameplay",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/77",
-      "updatedAt": "2026-10-31T05:57:41Z",
+      "updatedAt": "2026-12-22T06:11:39Z",
       "order": 71,
       "statusSource": "issue"
     },
@@ -3254,12 +3254,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Art production",
       "maturity": "Planned",
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/87",
-      "updatedAt": "2026-11-07T07:08:37Z",
+      "updatedAt": "2026-12-22T06:11:40Z",
       "order": 74,
       "statusSource": "issue"
     },
@@ -3458,12 +3458,12 @@
         }
       ],
       "status": "Backlog",
-      "priority": null,
+      "priority": "Later",
       "area": "Production tooling",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/91",
-      "updatedAt": "2026-11-12T00:34:57Z",
+      "updatedAt": "2026-12-22T06:11:42Z",
       "order": 78,
       "statusSource": "issue"
     },
@@ -3611,7 +3611,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/96",
-      "updatedAt": "2026-12-22T06:08:44Z",
+      "updatedAt": "2026-12-22T06:10:08Z",
       "order": 86,
       "statusSource": "issue"
     },
