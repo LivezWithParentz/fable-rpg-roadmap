@@ -168,7 +168,12 @@ def publish_item(issue: dict, project: dict, mapping: dict) -> dict | None:
                 note = plain(limit[1])
             break
     explicit = re.search(r'Feature maturity:\s*(Planned|Prototype|Implemented|Validated)', body)
-    status_match = re.search(r'Execution status:\*?\*?\s*(Backlog|In progress|Review|Done)', body, re.I)
+    roadmap_fields = '\n'.join(parts.get('roadmap fields', []))
+    status_match = re.search(
+        r'Execution status:\*?\*?\s*(Backlog|In progress|Review|Done)',
+        roadmap_fields or body,
+        re.I,
+    )
     fallback_status = status_match[1].capitalize() if status_match else 'Backlog'
     status = fields.get('Status') or ('Done' if issue['state'] == 'CLOSED' else fallback_status)
     if status not in ['Backlog', 'In progress', 'Review', 'Done']:
@@ -179,10 +184,12 @@ def publish_item(issue: dict, project: dict, mapping: dict) -> dict | None:
     order = int(milestone[1]) * 10 + (ord(milestone[2]) - 96 if milestone[2] else 0) if milestone else fields.get('position', issue['number'])
     if key == 'ART-02':
         note = 'Character art remains on hold pending Alex’s models and the relevant review. Delivery and technical checks do not imply visual approval.'
-    # GFX issues have a roadmap horizon before their Project priority is manually set.
-    # Project values still take precedence when supplied.
-    graphics_priority = re.search(r'(?im)^\s*[-*]?\s*Priority:\s*\*{0,2}(Now|Next|Later)\b', body) if category == 'gfx' else None
-    priority = fields.get('Priority') or (graphics_priority[1] if graphics_priority else None)
+    # Private issue cards can expose membership while withholding field values.
+    priority_match = re.search(
+        r'(?im)^\s*[-*]?\s*Priority:\s*\*{0,2}(Now|Next|Later)\b',
+        roadmap_fields or (body if category == 'gfx' else ''),
+    )
+    priority = fields.get('Priority') or (priority_match[1].capitalize() if priority_match else None)
     area = 'Graphics Overhaul' if category == 'gfx' else (
         fields.get('Area') or {'game': 'Gameplay', 'art': 'Art production', 'qa': 'Acceptance', 'ops': 'Production tooling'}[category])
     return {'key': key, 'number': issue['number'], 'title': plain(title), 'category': category,
@@ -191,7 +198,7 @@ def publish_item(issue: dict, project: dict, mapping: dict) -> dict | None:
             'area': area,
             'maturity': explicit[1] if explicit else None, 'note': note,
             'url': issue['url'], 'updatedAt': issue['updatedAt'], 'order': order,
-            'statusSource': 'project' if fields else 'issue'}
+            'statusSource': 'project' if fields.get('Status') else 'issue'}
 
 
 def main() -> None:
@@ -218,7 +225,7 @@ def main() -> None:
     fallback = [i['key'] for i in items if i['statusSource'] != 'project' and i['status'] != 'Done']
     print(f'Roadmap: {len(items)} items; {len(project)} project memberships; changed={changed}.')
     if fallback:
-        print('Project membership not yet linked for: ' + ', '.join(fallback))
+        print('Project status unavailable for: ' + ', '.join(fallback))
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
             output.write(f'changed={str(changed).lower()}\n')
