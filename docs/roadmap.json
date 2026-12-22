@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "415d38df1917aab53d7eeff91b2e55b79614ac0418f5650e7d54957f9cf93e9a",
-  "syncedAt": "2026-12-22T06:11:57.070184+00:00",
+  "contentVersion": "0ed52422f24e1dae1bc68ac0a53ff54d741eb4d18bda85e0f40175aaea7ac166",
+  "syncedAt": "2026-12-22T06:13:36.984037+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -3580,8 +3580,10 @@
       "number": 96,
       "title": "Build and review Tomas's tannery workshop",
       "category": "art",
-      "summary": "Build and review Tomas's tannery workshop.",
-      "scope": [],
+      "summary": "Tomas's functional tannery workshop placeholder is integrated into the game source. The production-quality building rebuild remains open under ART-11. The Windows package has not been refreshed for this change.",
+      "scope": [
+        "Tomas's functional tannery workshop placeholder is integrated into the game source. The production-quality building rebuild remains open under ART-11. The Windows package has not been refreshed for this change."
+      ],
       "evidence": [],
       "acceptance": [
         {
@@ -3611,7 +3613,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/96",
-      "updatedAt": "2026-12-22T06:10:08Z",
+      "updatedAt": "2026-12-22T06:13:23Z",
       "order": 86,
       "statusSource": "issue"
     },
