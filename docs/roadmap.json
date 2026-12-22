@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0ed52422f24e1dae1bc68ac0a53ff54d741eb4d18bda85e0f40175aaea7ac166",
-  "syncedAt": "2026-12-22T06:13:36.984037+00:00",
+  "contentVersion": "f2659fd3fbbe4881dd5fc1090d1cbeba1f3131e6d90dd336c5e8c2c81bdef35c",
+  "syncedAt": "2026-12-22T06:32:37.814826+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -3613,7 +3613,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/96",
-      "updatedAt": "2026-12-22T06:13:23Z",
+      "updatedAt": "2026-12-22T06:22:44Z",
       "order": 86,
       "statusSource": "issue"
     },
@@ -4082,9 +4082,9 @@
       "number": 117,
       "title": "Physics & Animation Lab — isolated Jolt baseline and active-ragdoll evaluation",
       "category": "game",
-      "summary": "Implemented passive lab baseline in Review. Jason approved the 18-bone skinned rig in the Compare skinned sword trial. Next, repeat the remaining low-force impacts and evaluate the active-ragdoll candidates separately. The current draft carries unrelated art and tooling changes that need separate review before merge.",
+      "summary": "Implemented passive lab baseline in Review. Jason approved the 18-bone rig in the Compare skinned sword trial. The lab-only draft adds 60 low-force impact checks. Both external candidates ran in their own demo projects. Remaining work includes visual review of ankle contact and running active ragdoll on the shared Hero rig.",
       "scope": [
-        "Implemented passive lab baseline in Review. Jason approved the 18-bone skinned rig in the Compare skinned sword trial. Next, repeat the remaining low-force impacts and evaluate the active-ragdoll candidates separately. The current draft carries unrelated art and tooling changes that need separate review before merge."
+        "Implemented passive lab baseline in Review. Jason approved the 18-bone rig in the Compare skinned sword trial. The lab-only draft adds 60 low-force impact checks. Both external candidates ran in their own demo projects. Remaining work includes visual review of ankle contact and running active ragdoll on the shared Hero rig."
       ],
       "evidence": [],
       "acceptance": [
@@ -4097,8 +4097,12 @@
           "text": "Existing humanoid idle/hit/death preview and resettable articulated proxy; directional impulses, adjustable mass/force, slow motion, props and frame timing."
         },
         {
+          "done": true,
+          "text": "Verify headless smoke, reset, joint stability and 60 low-force directional comparison trials."
+        },
+        {
           "done": false,
-          "text": "Verify headless smoke, reset, joint stability and manual rendered behavior at 1080p."
+          "text": "Review remaining ankle and floor-contact cases at 1080p."
         },
         {
           "done": false,
@@ -4115,7 +4119,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/117",
-      "updatedAt": "2026-12-22T06:08:51Z",
+      "updatedAt": "2026-12-22T06:32:20Z",
       "order": 91,
       "statusSource": "issue"
     }
