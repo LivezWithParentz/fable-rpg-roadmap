@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0b2b1b1c16375ca53a5627dfbc7b7db8cd0aa4accfbefa43392ef5b26db1b4ee",
-  "syncedAt": "2026-12-22T10:42:32.287376+00:00",
+  "contentVersion": "b13af605d9050a083ed50d709025e8c54903f8c40f7d2a3118f078fca7cf9951",
+  "syncedAt": "2026-12-23T02:43:23.102396+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -4199,6 +4199,48 @@
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/123",
       "updatedAt": "2026-12-22T08:31:00Z",
       "order": 93,
+      "statusSource": "issue"
+    },
+    {
+      "key": "ART-14",
+      "number": 124,
+      "title": "Deploy Polyy characters across the live campaign",
+      "category": "art",
+      "summary": "Bring the accepted Polyy cast into the standard Windows campaign and assign a suitable appearance to every campaign NPC.",
+      "scope": [
+        "The source audit found 36 assignments across village, regional, mill charter variants and hostile encounters. Live adults are fitted uniformly to 1.82 m. Child-role fits are 1.12 to 1.18 m. Native clips remain with their models. Existing combat timing drives the rig mapping. The packaged cast audit sampled 9,700 clips and the standard launcher passed startup. Stealth courtyard verification passed after preserving sneak approaches to Tomas. Dedicated Polyy corpse physics and severable geometry are follow-up work."
+      ],
+      "evidence": [],
+      "acceptance": [
+        {
+          "done": true,
+          "text": "Assign Polyy characters to all village, regional, mill and hostile roles."
+        },
+        {
+          "done": true,
+          "text": "Verify adult height and child-role scale in the running campaign."
+        },
+        {
+          "done": true,
+          "text": "Verify native animation libraries and binding of live combat motion."
+        },
+        {
+          "done": true,
+          "text": "Verify and promote the Windows export to the standard launcher."
+        },
+        {
+          "done": false,
+          "text": "Record the expanded cast's in-game visual review."
+        }
+      ],
+      "status": "Review",
+      "priority": "Now",
+      "area": "Art production",
+      "maturity": null,
+      "note": "",
+      "url": "https://github.com/LivezWithParentz/godot-game-main/issues/124",
+      "updatedAt": "2026-12-23T01:57:19Z",
+      "order": 94,
       "statusSource": "issue"
     }
   ]
