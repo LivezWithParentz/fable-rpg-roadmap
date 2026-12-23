@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "b13af605d9050a083ed50d709025e8c54903f8c40f7d2a3118f078fca7cf9951",
-  "syncedAt": "2026-12-23T02:43:23.102396+00:00",
+  "contentVersion": "7a3d8c961ce4c4d7e5986bd0b713139ea62a0201e9b4847c7f382532931197c4",
+  "syncedAt": "2026-12-23T09:08:19.525160+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -2276,6 +2276,26 @@
         {
           "done": true,
           "text": "Decide: expand Godot visual work, run a bounded Unity HDRP comparative prototype, or defer the engine decision."
+        },
+        {
+          "done": false,
+          "text": "Side-by-side screenshot comparisons show a clear reduction in cartoonish face/hair/material cues without losing expression or silhouette; include real game-camera views, not only beauty renders."
+        },
+        {
+          "done": false,
+          "text": "Existing rig compatibility, NPC task animations (including hand/tool contact), locomotion, combat, attachments, dialogue and schedule interactions pass targeted tests; no regressions to navigation, collision, stable IDs, save files or world state."
+        },
+        {
+          "done": false,
+          "text": "Benchmark representative village NPC density and memory/frame pacing on known hardware. Visual-quality gains may justify modest FPS reductions per existing performance policy; document trade-offs and outliers, do not claim a universal 60-FPS gate."
+        },
+        {
+          "done": false,
+          "text": "Keep existing production character models, source files, approved graphics assets and launcher intact until explicit approval; use isolated branches/review assets and reversible imports."
+        },
+        {
+          "done": false,
+          "text": "Record actual evidence and next tasks in PLAN.md / ARTPLAN.md as appropriate; never mark complete based only on import or automated tests."
         }
       ],
       "status": "Done",
@@ -2284,7 +2304,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/56",
-      "updatedAt": "2026-10-28T03:20:09Z",
+      "updatedAt": "2026-12-23T05:34:19Z",
       "order": 53,
       "statusSource": "issue"
     },
@@ -3668,7 +3688,11 @@
       "scope": [
         "Tomas is the first campaign pilot for the timed waypoint loop inspired by Village NPC Kit Lite. He takes short walks between evening stops, pauses when approached, and returns to the scheduled gathering point if an optional stop is unreachable. Existing work and home destinations, social and narrative authority, and optional Mira dialogue remain in place. No external addon or art is required.",
         "The focused Godot source test passed waypoint arrival, proximity interruption, blocked-stop recovery, and work/home transitions. The onboarding workflow, broader task coverage, exported review, and player acceptance are open. See GAME-34 in PLAN.md.",
-        "The village scene now accepts Inspector-authored schedules for new or existing actors. Each profile defines work, evening and home destinations, plus an optional native Polyy work clip and work-facing direction. Tomas is the first configured example. The headless schedule check registered a second fixture contact and verified task arrival, interaction interruption, resumption and departure. The Polyy Tomas assignment and bench pose remain a windowed review candidate."
+        "The village scene now accepts Inspector-authored schedules for new or existing actors. Each profile defines work, evening and home destinations, plus an optional native Polyy work clip and work-facing direction. Tomas is the first configured example. The headless schedule check registered a second fixture contact and verified task arrival, interaction interruption, resumption and departure. The Polyy Tomas assignment and bench pose remain a windowed review candidate.",
+        "The full-day Greyhaven slice authors work, evening and home stops for all eleven scheduled residents, with native Polyy clips for ten civilians and the established equipped poses for the guard. The same Inspector resource authors new resident stops and per-phase clips. Source checks cover three-phase playback and the travel-to-work transition. The live observer review is available for prop alignment and animation approval before the issue advances.",
+        "The forge strike is an isolated animation prototype that uses the existing Polyy armorer pose as its baseline. Authored cubic curves define wind-up, impact, rebound and recovery against a stable fixture. The source check verified striking-face contact, stationary feet, sampled surface clearance and matching loop endpoints. Campaign workstation placement and hands-on motion review remain open.",
+        "The forge review follow-up corrected reported arm and hand deformation by writing local joint rotations and preserving rig offsets and scales. The expanded five-cycle test passed joint continuity and the original contact and stance checks. Jason reported that the revised arm motion looked much better in the isolated review. Campaign workstation placement remains open.",
+        "Two more isolated town work actions reuse the forge arm solve. Tomas scrapes leather and Mira wipes a counter, with surface contact verified throughout each authored stroke. Both rendered contact poses were checked. Campaign workstation fit and hands-on approval remain open."
       ],
       "evidence": [],
       "acceptance": [
@@ -3707,7 +3731,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/99",
-      "updatedAt": "2026-12-22T09:04:23Z",
+      "updatedAt": "2026-12-23T05:28:54Z",
       "order": 82,
       "statusSource": "issue"
     },
@@ -3860,9 +3884,9 @@
       "number": 103,
       "title": "Replace low-fidelity village buildings with approved Blender-authored architecture",
       "category": "art",
-      "summary": "Prototype in Review. The previous cottage was rejected for roof proportions, porch overlap and doorway clearance. The latest source-vertex test also rejected one roof/gable pairing. Draft PR #104 was superseded by the original-kit workflow. Next, verify an exact kit pairing and measure roof coverage, ridge alignment and a…",
+      "summary": "ART-11 remains in Review. A new isolated two-storey prototype supports Hero entry, interior camera movement and exit. The navigation agent found a path through the open bay with finer lab settings. Roof coverage and entrance sampling passed. The paired roof and gable seams, 237 potential mesh contacts, a working full-height…",
       "scope": [
-        "Prototype in Review. The previous cottage was rejected for roof proportions, porch overlap and doorway clearance. The latest source-vertex test also rejected one roof/gable pairing. Draft PR #104 was superseded by the original-kit workflow. Next, verify an exact kit pairing and measure roof coverage, ridge alignment and a Hero-passable entrance. In-engine visual approval is still required before village rollout."
+        "ART-11 remains in Review. A new isolated two-storey prototype supports Hero entry, interior camera movement and exit. The navigation agent found a path through the open bay with finer lab settings. Roof coverage and entrance sampling passed. The paired roof and gable seams, 237 potential mesh contacts, a working full-height door and visual review remain open. No village replacement or wider kit rollout."
       ],
       "evidence": [],
       "acceptance": [
@@ -3901,7 +3925,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/103",
-      "updatedAt": "2026-12-22T06:08:46Z",
+      "updatedAt": "2026-12-23T03:41:09Z",
       "order": 90,
       "statusSource": "issue"
     },
@@ -4208,7 +4232,7 @@
       "category": "art",
       "summary": "Bring the accepted Polyy cast into the standard Windows campaign and assign a suitable appearance to every campaign NPC.",
       "scope": [
-        "The source audit found 36 assignments across village, regional, mill charter variants and hostile encounters. Live adults are fitted uniformly to 1.82 m. Child-role fits are 1.12 to 1.18 m. Native clips remain with their models. Existing combat timing drives the rig mapping. The packaged cast audit sampled 9,700 clips and the standard launcher passed startup. Stealth courtyard verification passed after preserving sneak approaches to Tomas. Dedicated Polyy corpse physics and severable geometry are follow-up work."
+        "The source audit found 36 assignments across village, regional, mill charter variants and hostile encounters. Live adults are fitted uniformly to 1.82 m. Child-role fits are 1.12 to 1.18 m. Native clips remain with their models. Existing combat timing drives the rig mapping. The packaged cast audit sampled 9,700 clips and the standard launcher passed startup. Stealth courtyard verification passed after preserving sneak approaches to Tomas. Jason approved the NPC appearances in the live Windows build. Dedicated Polyy corpse physics and severable geometry are follow-up work."
       ],
       "evidence": [],
       "acceptance": [
@@ -4229,17 +4253,17 @@
           "text": "Verify and promote the Windows export to the standard launcher."
         },
         {
-          "done": false,
+          "done": true,
           "text": "Record the expanded cast's in-game visual review."
         }
       ],
-      "status": "Review",
+      "status": "Done",
       "priority": "Now",
       "area": "Art production",
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/124",
-      "updatedAt": "2026-12-23T01:57:19Z",
+      "updatedAt": "2026-12-23T02:55:07Z",
       "order": 94,
       "statusSource": "issue"
     }
