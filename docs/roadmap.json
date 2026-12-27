@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "6b1e8ae983ff93c3f473abbaa56382b192cf29c2af67723c66477e51b919f797",
-  "syncedAt": "2026-12-24T07:53:17.818914+00:00",
+  "contentVersion": "4ae1d655d4a3fca14087e471e9f322005fbd5b57663650f23fe07bee44c605d0",
+  "syncedAt": "2026-12-27T09:39:27.316369+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -3884,9 +3884,9 @@
       "number": 103,
       "title": "Replace low-fidelity village buildings with approved Blender-authored architecture",
       "category": "art",
-      "summary": "ART-11 remains in Review. A new isolated two-storey prototype supports Hero entry, interior camera movement and exit. The navigation agent found a path through the open bay with finer lab settings. Roof coverage and entrance sampling passed. The paired roof and gable seams, 237 potential mesh contacts, a working full-height…",
+      "summary": "ART-11 remains in Review. Low-angle review exposed an attic opening and a misaligned doorway header. Both revised lab layouts now have a continuous soffit and aligned header. The Hero and Mira passed the open entrance tests. Full-size panels still intersect roof timbers. Strict export, moving door tests, visual approval and…",
       "scope": [
-        "ART-11 remains in Review. A new isolated two-storey prototype supports Hero entry, interior camera movement and exit. The navigation agent found a path through the open bay with finer lab settings. Roof coverage and entrance sampling passed. The paired roof and gable seams, 237 potential mesh contacts, a working full-height door and visual review remain open. No village replacement or wider kit rollout."
+        "ART-11 remains in Review. Low-angle review exposed an attic opening and a misaligned doorway header. Both revised lab layouts now have a continuous soffit and aligned header. The Hero and Mira passed the open entrance tests. Full-size panels still intersect roof timbers. Strict export, moving door tests, visual approval and Windows package review remain open. No village assets changed."
       ],
       "evidence": [],
       "acceptance": [
@@ -3925,7 +3925,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/103",
-      "updatedAt": "2026-12-24T06:27:23Z",
+      "updatedAt": "2026-12-27T05:10:53Z",
       "order": 90,
       "statusSource": "issue"
     },
