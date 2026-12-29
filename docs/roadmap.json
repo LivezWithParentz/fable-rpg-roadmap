@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2fc22a1fc272f2d9baf22c87511fee70ce0a7a4db03f2db96eae0be01ac7cb99",
-  "syncedAt": "2026-12-27T20:58:45.502028+00:00",
+  "contentVersion": "0803acbf977079b2d9a8965901af64c2ad714ca7d63f812266301a32ffeae656",
+  "syncedAt": "2026-12-29T08:49:46.352182+00:00",
   "items": [
     {
       "key": "QA-01",
@@ -2015,7 +2015,7 @@
       "maturity": null,
       "note": "",
       "url": "https://github.com/LivezWithParentz/godot-game-main/issues/47",
-      "updatedAt": "2026-12-22T07:39:11Z",
+      "updatedAt": "2026-12-29T07:49:20Z",
       "order": 47,
       "statusSource": "issue"
     },
